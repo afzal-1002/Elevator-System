@@ -1,4 +1,4 @@
-# Liftuj
+# Elevator System
 
 Liftuj is an elevator service platform for a technician team maintaining elevators across housing co-op buildings. Residents report a problem by picking their building and elevator — no account, no login — and choosing Emergency ("someone is stuck", jumps the dispatch queue to the nearest technician) or Normal service (door issues, lights, noise, inspections). They can then track the report's live status with no login, just the link they were given.
 
