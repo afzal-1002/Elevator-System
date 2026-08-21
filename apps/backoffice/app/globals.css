@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  /* Same petrol-teal/warm-crimson system as the portal (see its globals.css
+     for the rationale) — a deep ink-teal stands in for the old plain-blue
+     sidebar navy so the whole app reads as one consistent, non-generic
+     palette rather than stock Tailwind blue. */
+  --bg: #f5f3ee;
+  --ink: #23262b;
+  --muted: #6b6f76;
+  --line: #e1ddd2;
+  --card: #ffffff;
+  --navy: #16333a;
+  --accent: #1f6f78;
+  --accent-2: #17565d;
+  --emergency: #c1483f;
+  --emergency-soft: #fbeae6;
+  --danger: #b3392f;
+  --ok: #2f8f5b;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+}

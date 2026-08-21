@@ -1,0 +1,25 @@
+{
+  "name": "liftuj",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Liftuj — elevator service platform for housing co-ops",
+  "workspaces": [
+    "apps/portal",
+    "apps/backoffice"
+  ],
+  "scripts": {
+    "dev:portal": "npm run dev -w portal",
+    "dev:backoffice": "npm run dev -w backoffice",
+    "build:portal": "npm run build -w portal",
+    "build:backoffice": "npm run build -w backoffice",
+    "lint": "npm run lint -w portal && npm run lint -w backoffice",
+    "typecheck": "npm run typecheck -w portal && npm run typecheck -w backoffice",
+    "test": "npm run test -w portal && npm run test -w backoffice",
+    "docker:up": "powershell -File scripts/docker.ps1 up",
+    "docker:down": "powershell -File scripts/docker.ps1 down",
+    "docker:clean": "powershell -File scripts/docker.ps1 clean"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  /* A deep petrol teal for everyday use — calm and trustworthy without being
+     the stock Tailwind blue — with a warm, muted crimson reserved
+     specifically for the emergency ("someone is stuck") path so urgency is
+     communicated by color, not just words. Background is a warm paper tone
+     rather than cold blue-gray, easier on the eye over long sessions. */
+  --bg: #f7f5f0;
+  --ink: #23262b;
+  --muted: #6b6f76;
+  --line: #e4e0d6;
+  --card: #ffffff;
+  --accent: #1f6f78;
+  --accent-2: #17565d;
+  --accent-soft: #e4f0ef;
+  --emergency: #c1483f;
+  --emergency-2: #9c372f;
+  --emergency-soft: #fbeae6;
+  --danger: #b3392f;
+  --danger-soft: #f7e6e3;
+  --ok: #2f8f5b;
+  --ok-soft: #e6f3ea;
+  --warn: #b07a25;
+  --warn-soft: #f5ecd9;
+  --header: 64px;
+  --radius: 18px;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  font-size: 15.5px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.01em;
+}
+
+a { color: inherit; }
+
+* {
+  scrollbar-width: thin;
+}
